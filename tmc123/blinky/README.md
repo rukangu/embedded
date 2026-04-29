@@ -175,6 +175,7 @@ Roadmap for building this into a serious embedded skill set, in the order I plan
 - Texas Instruments, *TM4C123GH6PM Datasheet* (SPMS376) - the authoritative source for register addresses and bit definitions.
 - Texas Instruments, *EK-TM4C123GXL User Guide* (SPMU296) - board-level documentation.
 - ARM, *Cortex-M4 Devices Generic User Guide* (DUI 0553) - core architecture reference for exception handling, NVIC, SysTick.
+- Claude code and Gemini code helped with the writing of thie docucment, a lot of the troubleshooting, and generating the actual code.
 
 ## License
 
