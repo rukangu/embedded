@@ -1,0 +1,83 @@
+# ==========================================
+# Build Artifacts & Compiled Binaries
+# ==========================================
+# Object files
+*.o
+*.obj
+
+# Executables and flashed binaries
+*.elf
+*.bin
+*.hex
+*.out
+*.exe
+
+# Static libraries
+*.a
+*.lib
+
+# ==========================================
+# Compiler & Linker Outputs
+# ==========================================
+# Dependency tracking files
+*.d
+
+# Memory map and listing files (Crucial to ignore as they change every compile)
+*.map
+*.lst
+
+# GCC Stack usage files
+*.su
+
+# Standard build directories
+build/
+out/
+Debug/
+Release/
+*.dir/
+
+# ==========================================
+# Hardware Debuggers & Flashers
+# ==========================================
+# OpenOCD logs
+openocd.log
+
+# J-Link / Segger logs and settings
+JLinkLog.txt
+*.jlink
+
+# ST-Link logs
+st-link.log
+
+# ==========================================
+# IDEs & Code Editors
+# ==========================================
+# VS Code
+.vscode/*
+# (Optional) Uncomment the lines below if you want to share 
+# your specific debug/build tasks with a team:
+#!.vscode/tasks.json
+#!.vscode/launch.json
+#!.vscode/c_cpp_properties.json
+
+# Eclipse / STM32CubeIDE / CCS
+.metadata/
+.project
+.cproject
+.settings/
+*.launch
+
+# Vim / Emacs backup files
+*.swp
+*~
+\#*\#
+
+# ==========================================
+# OS Generated Files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Trashes
+ehthumbs.db
+Thumbs.db
